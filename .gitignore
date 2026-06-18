@@ -1,0 +1,8 @@
+# Environment variables — KHÔNG commit lên git
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
